@@ -10,11 +10,11 @@ Powered by a backend database system we can talk to? [skyClutch](https://www.sky
 
 ### [Food Bank for the Heartland](https://foodbankheartland.org/get-food/find-food-locations-now/)
 
-Great map coverage of most of Nebraska and 2-county wide strip of western Iowa (Lincoln Food Bank covers Lincoln and counties south).
+Great map coverage (Lincoln Food Bank covers Lincoln and counties south).
 
-Most datapoints are lacking in detail, they just say "call this number for details". No schedule info.
+"Distributes food to 600 food pantries, schools, emergency shelters and other nonprofit partners. We are the largest food bank in Nebraska and Iowa, serving 93 counties in the two-state region." [YouTube](https://www.youtube.com/user/FoodBankHeartland)
 
-[YouTube](https://www.youtube.com/user/FoodBankHeartland)
+Most datapoints are lacking in detail, they just say "call this number for details." No schedule info.
 
 ### [Lincoln Food Bank](https://www.lincolnfoodbank.org/get-food/food-finder/)
 
