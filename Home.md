@@ -18,7 +18,7 @@ Most datapoints are lacking in detail, they just say "call this number for detai
 
 ### [Lincoln Food Bank](https://www.lincolnfoodbank.org/get-food/food-finder/)
 
-Great schedule system built in. No map.
+Great schedule system built in. No map?
 
 ### [foodpantries.org](https://www.foodpantries.org/address_geo.php)
 
