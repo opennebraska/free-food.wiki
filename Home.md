@@ -20,6 +20,10 @@ Most datapoints are lacking in detail, they just say "call this number for detai
 
 Great schedule system built in. No map?
 
+### [Foodnet Lincoln](http://foodnetlincoln.org/distribution-site-map/)
+
+Great map, clicking the icons lists schedule. [Full schedule](http://foodnetlincoln.org/sites/). Lincoln only.
+
 ### [foodpantries.org](https://www.foodpantries.org/address_geo.php)
 
 Address search pops up many locations. Database seems thin?
