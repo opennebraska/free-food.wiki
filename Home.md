@@ -28,4 +28,4 @@ Address search pops up many locations. Database seems thin?
 
 Address search pops up many locations. Database seems thin?
 
-Comment system: people posting questions on 
+Comment system: people [posting questions](https://www.freefood.org/l/the_nebraska_food_bank_network_inc) that go unanswered.
