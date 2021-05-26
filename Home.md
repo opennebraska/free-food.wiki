@@ -1,12 +1,14 @@
 Should we work on this project at all? Should we instead contribute to existing projects?
 
-### [211iowa.org](https://www.211iowa.org/search/?taxonomyName=%20Food&location=68102) (lots of Omaha+ data)
+### [ne211.org](https://www.ne211.org/search/?taxonomyName=%20Food&location=68102) & [211iowa.org](https://www.211iowa.org/search/?taxonomyName=%20Food&location=68102)
 
 Great map search. Tons of categories other than Food. Tons of sub-categories of Food: Baby Food, Community Gardens/Gardening, Congregate/Home Delivered Meals, Farmers Markets, Food Co-Ops, Food Pantries/Fresh Food, Food Stamps/SNAP, Food Vouchers, Free Meals, Other Food Programs, WIC
 
 Lots of in-database details per location.
 
-Powered by a backend database system we can talk to? [skyClutch](https://www.skyclutch.com/software-features/)
+* Powered by a backend database system... [skyClutch](https://www.skyclutch.com/software-features/)
+* In Omaha+, driven by [United Way of the Midlands](https://www.unitedwaymidlands.org/) "If your Agency is in the Nebraska 211 database and you would like to update your information, please email recordupdates@uwmidlands.org or call (402) 522-7927."
+* 211 in Iowa and Nebraska follows standards recommended by the [Alliance of Information and Referral Systems (AIRS)](https://www.airs.org/i4a/pages/index.cfm?pageid=1).
 
 ### [Food Bank for the Heartland](https://foodbankheartland.org/get-food/find-food-locations-now/)
 
