@@ -10,6 +10,7 @@ Lots of in-database details per location.
 * In Omaha+, driven by [United Way of the Midlands](https://www.unitedwaymidlands.org/) "If your Agency is in the Nebraska 211 database and you would like to update your information, please email recordupdates@uwmidlands.org or call (402) 522-7927."
 * "211 in Iowa and Nebraska follows standards recommended by the [Alliance of Information and Referral Systems (AIRS)](https://www.airs.org/i4a/pages/index.cfm?pageid=1)".
 * "Nebraska 211 keeps an accurate and comprehensive database that you can use to find health and human services to meet your needs. Our database allows you to browse hundreds of services online and learn about specific programs, intake requirements, eligibility, operation hours and more. The database also has information on disaster-related services."
+* Statistics of the phone calls they get: https://ne.211counts.org/
 
 ### [Food Bank for the Heartland](https://foodbankheartland.org/get-food/find-food-locations-now/)
 
