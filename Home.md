@@ -11,6 +11,8 @@ Lots of in-database details per location.
 * "211 in Iowa and Nebraska follows standards recommended by the [Alliance of Information and Referral Systems (AIRS)](https://www.airs.org/i4a/pages/index.cfm?pageid=1)".
 * "Nebraska 211 keeps an accurate and comprehensive database that you can use to find health and human services to meet your needs. Our database allows you to browse hundreds of services online and learn about specific programs, intake requirements, eligibility, operation hours and more. The database also has information on disaster-related services."
 * Statistics of the phone calls they get: https://ne.211counts.org/
+* [Android mobile app](https://play.google.com/store/apps/details?id=com.bluecompass.Nebraska211) is solid, no map.
+  Published by [Blue Compass Interactive, LLC](https://play.google.com/store/apps/developer?id=Blue+Compass+Interactive,+LLC).
 
 ### [Food Bank for the Heartland](https://foodbankheartland.org/get-food/find-food-locations-now/)
 
