@@ -30,6 +30,10 @@ Great schedule system built in. No map?
 
 Great map, clicking the icons lists schedule. [Full schedule](http://foodnetlincoln.org/sites/). Lincoln only.
 
+### SFSP / No Kid Hungry / [Nebraska Appleseed](https://neappleseed.org/civi?civiwp=CiviCRM&q=civicrm%2Fmailing%2Fview&reset=1&id=2656)
+
+The Summer Food Service Program (SFSP) will continue to provide FREE meals for children ages 1 to 18 during the months when school is out this year. The No Kid Hungry campaign has made it easy to find a location near you through their texting service locator. Nationwide, individuals can text FOOD or COMIDA to 877877 to find a meal service location near them. The texting service is being updated regularly and is active nationwide.
+
 ### [foodpantries.org](https://www.foodpantries.org/address_geo.php)
 
 Address search pops up many locations. Database seems thin?
