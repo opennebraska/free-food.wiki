@@ -1,6 +1,6 @@
 Should we work on this project at all? Should we instead contribute to existing projects?
 
-### [ne211.org](https://www.ne211.org/search/?taxonomyName=%20Food&location=68102) & [211iowa.org](https://www.211iowa.org/search/?taxonomyName=%20Food&location=68102)
+### [ne211.org](https://search.ne211.org/search?query=BD-1800.1500%2CBD-1800.2000%2CBD-5000.1500%2CBD-5000.3500%2CBD-5000.8300%2CBD-5000.8500%2CNL-6000.2000%2CBD-1800.8200.250&query_label=I+need+food&query_type=taxonomy&location=Omaha%2C+Nebraska+68112%2C+United+States&radius=50&lat=41.336609&lon=-95.959643&query_language=en) & [211iowa.org](https://www.211iowa.org/search/?taxonomyName=%20Food&location=68102)
 
 Great map search. Tons of categories other than Food. Tons of sub-categories of Food: Baby Food, Community Gardens/Gardening, Congregate/Home Delivered Meals, Farmers Markets, Food Co-Ops, Food Pantries/Fresh Food, Food Stamps/SNAP, Food Vouchers, Free Meals, Other Food Programs, WIC
 
