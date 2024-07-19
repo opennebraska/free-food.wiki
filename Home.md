@@ -1,6 +1,6 @@
 Should we work on this project at all? Should we instead contribute to existing projects?
 
-## Nebraska / Iowa specific resources
+# Nebraska / Iowa specific resources
 
 ### [ne211.org](https://search.ne211.org/search?query=BD-1800.1500%2CBD-1800.2000%2CBD-5000.1500%2CBD-5000.3500%2CBD-5000.8300%2CBD-5000.8500%2CNL-6000.2000%2CBD-1800.8200.250&query_label=I+need+food&query_type=taxonomy&location=Omaha%2C+Nebraska+68112%2C+United+States&radius=50&lat=41.336609&lon=-95.959643&query_language=en) & [211iowa.org](https://www.211iowa.org/search/?taxonomyName=%20Food&location=68102)
 
@@ -41,7 +41,14 @@ Great map, clicking the icons lists schedule. [Full schedule](http://foodnetlinc
 
 The Summer Food Service Program (SFSP) will continue to provide FREE meals for children ages 1 to 18 during the months when school is out this year. The No Kid Hungry campaign has made it easy to find a location near you through their texting service locator. Nationwide, individuals can text FOOD or COMIDA to 877877 to find a meal service location near them. The texting service is being updated regularly and is active nationwide.
 
-## Nationwide resources
+# Nationwide resources
+
+### Hack for LA: [Food Oasis](https://github.com/hackforla/food-oasis)
+
+* [la.foodoasis.net](https://la.foodoasis.net/) or [foodoasis.la](https://foodoasis.la/) - Los Angeles County
+* [hi.foodoasis.net](https://hi.foodoasis.net/) - The Hawaiian Islands
+* [sb.foodoasis.net](https://sb.foodoasis.net/) - Santa Barbara County
+* [mck.foodoasis.net](https://mck.foodoasis.net/) - McKinney, TX
 
 ### [FoodFinder](https://foodfinder.us/)
 
