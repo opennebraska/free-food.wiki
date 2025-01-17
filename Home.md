@@ -8,6 +8,7 @@ Great map search. Tons of categories other than Food. Tons of sub-categories of 
 
 Lots of in-database details per location.
 
+* I've chatted with the developers in [in Discord](https://discord.gg/R3bCr7MKcT). @Skyler was very friendly, helpful in 2024.
 * "Powered by" [skyClutch](https://www.skyclutch.com/software-features/)
 * In Omaha+, driven by [United Way of the Midlands](https://www.unitedwaymidlands.org/) "If your Agency is in the Nebraska 211 database and you would like to update your information, please email recordupdates@uwmidlands.org or call (402) 522-7927."
 * "211 in Iowa and Nebraska follows standards recommended by the [Alliance of Information and Referral Systems (AIRS)](https://www.airs.org/i4a/pages/index.cfm?pageid=1)".
