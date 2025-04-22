@@ -45,6 +45,7 @@ The Summer Food Service Program (SFSP) will continue to provide FREE meals for c
 ### Others
 
 * [Free Farm Syndicate](https://freefarmsyndicate.org/) (Omaha)
+* [City Sprouts Free Fridge + Pantry](https://www.omahasprouts.org/pantry) (Omaha)
 * [Everett Free Grocery Program](https://www.facebook.com/everettfreegroceryprogram/) (Lincoln)
 
 
